@@ -28,4 +28,6 @@
 - Stundensatz, Tagessatz, Kilometersatz und Materialwert werden als Nettowerte gespeichert.
 - Der kundenspezifische Steuersatz wird bei der Rechnungsstellung berücksichtigt.
 
+## Entwicklungsumgebung unter Linux Mint
+source .venv/bin/activate
 
